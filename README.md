@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I live in Vermont, and don't really code much. I like doing outdoorsy stuff. 🛶 ⛵ ✈️ 👟
+
 <!--
 **nalanbar/nalanbar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
